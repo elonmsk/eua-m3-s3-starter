@@ -1,5 +1,7 @@
 # Your harness, in code (Module 3, Session 3)
 
+Complete setup and lab manual: [MANUAL.md](./MANUAL.md) · [Session 3 - Complete Setup & Lab Manual.pdf](./Session%203%20-%20Complete%20Setup%20%26%20Lab%20Manual.pdf)
+
 A small LangChain agent that reads a fictional Obsidian vault (\`vault/\`) and writes a daily summary note, running on a **local** model served by LM Studio. During the session you add the harness piece by piece as middleware.
 
 ## Setup (under 2 minutes)
